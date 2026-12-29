@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة bigtable للغة APL
 
 قاعدة بيجتيبل. كلمات عربية للغة APL تلف حزمة Python الحقيقية `google.cloud.bigtable`.
